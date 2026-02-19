@@ -38,7 +38,7 @@
     background-color: transparent;
     border-radius: 30px;
     padding: 8px 20px;
-    border: 2px solid black ;
+    border: 2px solid rgba(0, 0, 0, 0.457) ;
     font-size: 16px;
     color: rgb(16, 19, 248);
 
@@ -47,7 +47,7 @@
  background-color: blue;
     border-radius: 30px;
     padding: 8px 20px;
-    border: 2px solid ;
+    border: 2px solid  ;
     font-size: 16px;
     color: rgb(255, 255, 255);
 }
@@ -90,7 +90,7 @@
      background-color: transparent;
     border-radius: 30px;
     padding: 8px 20px;
-    border: 2px solid black ;
+    border: 2px solid rgba(0, 0, 0, 0.457)  ;
     font-size: 16px;
     color: rgb(16, 19, 248);
 }
@@ -173,6 +173,7 @@
     border: 2px solid  ;
     font-size: 16px;
     margin-top: 20px;
+    margin-bottom: 20px;
     margin-left: 2rem;
    color: rgb(255, 255, 255);
     background-color: blue;
@@ -185,9 +186,105 @@
     border: 2px solid black;
 
 }
+/* fourth */
 #third_4 {
    
    text-align: center;
 }
+
+.fourth_one{
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+.fourth{
+    margin-top: 10px;
+    display: grid;
+    
+    grid-template-columns: 50% 50%;
+}
+.fourth h2,p{
+    font-family: Tahoma, Verdana, sans-serif;
+}
+#fourth_button{
+    background-color: transparent;
+    border-radius: 30px;
+    padding: 8px 20px;
+    border: 2px solid rgba(0, 0, 0, 0.457)  ;
+    font-size: 16px;
+    color: black;
+}
+
+.fourth_two{
+    background-color: rgba(233, 233, 236, 0.74);
+    display: grid;
+    height: 80px;
+    margin-top: 20px;
+    margin-left: 10px;
+    align-items: center;
+    padding-left: 20px;
+    border-radius: 10px;
+    grid-template-columns: 50% 50%;
+}
+.fourth_two div{
+  align-items: center;
+    
+}
+.fourth_three{
+    display: grid;
+    
+    grid-template-columns: 80% 20%;
+}
+.fourth_button{
+    height: 30px;
+    width: 30px;
+    background-color: blue;
+    color: aliceblue;
+    border: 1px solid white;
+    border-radius: 50%;
+}
+.fourth_two:hover{
+    background-color: rgba(8, 8, 232, 0.995);
+    .fourth_button{
+        background-color: white;
+        border: 1px solid black;
+        color: black;
+    }
+   div h3,.fourth_three p{
+        color: aliceblue;
+    }
+}
+.fifth{
+    background-color: rgba(233, 233, 236, 0.74);
+    border-radius: 20px;
+    
+    padding-left: 20px;
+}
+.fifth button{
+    margin-top: 20px;
+}
+.fifth_one{
+    margin-top: 10px;
+    display: flex;
+    
+    justify-content: space-between;
+}
+.fifth_button{
+     background-color: transparent;
+    border-radius: 30px;
+    padding: 8px 20px;
+    border: 2px solid ;
+    font-size: 16px;
+    margin-top: 20px;
+    width: 130px;
+    margin-right: 10px;
+    margin-left: 2rem;
+    color: rgb(255, 255, 255);
+    background-color: blue;
+}
+.fifth_img{
+   
+}
+
 
 
