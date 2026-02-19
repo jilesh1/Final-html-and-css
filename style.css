@@ -1,0 +1,193 @@
+*{
+    padding: 0;
+    margin: 0;
+
+}
+.navbar{
+    margin-top: 10px;
+    display: flex;
+    justify-content: space-around;
+    border-radius: 10px;
+    align-items: center;
+   
+
+}
+.navbar .list li{
+    display: flex;
+    margin-left: 30px;
+    
+
+}
+.navbar .list {
+     display: flex;
+   
+}
+.navbar .list li a{
+    font-family: Tahoma, Verdana, sans-serif;
+  
+    color: black;
+    text-decoration: none;
+}
+.navbar .list li a:hover{
+    color: rgb(87, 216, 234);
+}
+.button{
+    align-items: center;
+}
+.Singup{
+    background-color: transparent;
+    border-radius: 30px;
+    padding: 8px 20px;
+    border: 2px solid black ;
+    font-size: 16px;
+    color: rgb(16, 19, 248);
+
+}
+.Get_start{
+ background-color: blue;
+    border-radius: 30px;
+    padding: 8px 20px;
+    border: 2px solid ;
+    font-size: 16px;
+    color: rgb(255, 255, 255);
+}
+.Get_start:hover{
+    background-color: transparent;
+    color: black;
+    border: 2px solid blue;
+}
+.Singup:hover{
+     background-color: blue;
+     color: rgb(255, 255, 255);
+
+}
+.img_1 img{
+    width: 90%;
+    max-width: 400px;
+    height: auto;
+}
+
+.one{
+    display: flex;
+    align-items: center;
+    border-radius: 20px;
+    background-color: rgb(243, 245, 245);
+    
+}
+#one_getstart{
+     background-color: transparent;
+    border-radius: 30px;
+    padding: 8px 20px;
+    border: 2px solid ;
+    font-size: 16px;
+    margin-top: 20px;
+    margin-left: 2rem;
+    color: rgb(255, 255, 255);
+    background-color: blue;
+
+}
+#one_freetrial{
+     background-color: transparent;
+    border-radius: 30px;
+    padding: 8px 20px;
+    border: 2px solid black ;
+    font-size: 16px;
+    color: rgb(16, 19, 248);
+}
+#one_text h1{
+     font-family: Tahoma, Verdana, sans-serif;
+     justify-self: self-start;
+     margin-left: 2rem;
+}
+#one_text p{
+    font-family: Tahoma, Verdana, sans-serif;
+   justify-self: self-start;
+     margin-left: 2rem;
+     margin-top: 20px; 
+}
+#one_getstart:hover{
+    background-color: transparent;
+    color: black;
+    border: 2px solid blue;
+}
+#one_freetrial:hover{
+     background-color: blue;
+     color: rgb(255, 255, 255);
+
+}
+
+/* second */
+.second{
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    
+
+   
+}
+.second div h1{
+    font-family: Tahoma, Verdana, sans-serif;
+}
+
+/* third */
+
+.third{
+    background-color: rgb(243, 245, 245);
+    margin-top: 10px;
+    border-radius: 10px;
+}
+.third #third_1{
+    display: flex;
+    
+    align-items: center;
+}
+
+#third_1 {
+    margin-left: 20px;
+    margin-top: 20px;
+     display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+#third_1 h3{
+    font-family: Tahoma, Verdana, sans-serif;
+}
+#third_1 p{
+    font-family: Tahoma, Verdana, sans-serif;
+}
+#third_2,
+#third_3{
+    flex: 1;   /* Equal width */
+}
+#third_4 img{
+    width: 100%;
+    height: 100%;
+    
+    margin-top: 20px;
+}
+#third_button{
+    
+    border-radius: 30px;
+    padding: 8px 20px;
+    border: 2px solid  ;
+    font-size: 16px;
+    margin-top: 20px;
+    margin-left: 2rem;
+   color: rgb(255, 255, 255);
+    background-color: blue;
+    
+
+}
+#third_button:hover{
+      background-color: transparent;
+    color: black;
+    border: 2px solid black;
+
+}
+#third_4 {
+   
+   text-align: center;
+}
+
+
